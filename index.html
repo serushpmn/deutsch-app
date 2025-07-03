@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>کتابخانه دوزبانه</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Vazirmatn:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="app-header">
+        <h1 class="app-title">کتابخانه دوزبانه 🇩🇪 🇮🇷</h1>
+        <div class="theme-switch-wrapper">
+            <label class="theme-switch" for="checkbox">
+                <input type="checkbox" id="checkbox" />
+                <div class="slider round"></div>
+            </label>
+            <span class="theme-text">حالت شب</span>
+        </div>
+    </header>
+
+    <main class="container gallery-page">
+        <section class="filter-section">
+            <h2>فیلتر بر اساس سطح:</h2>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-level="all">همه</button>
+                <button class="filter-btn" data-level="beginner">مبتدی</button>
+                <button class="filter-btn" data-level="intermediate">متوسط</button>
+                <button class="filter-btn" data-level="advanced">پیشرفته</button>
+            </div>
+        </section>
+
+        <section class="text-gallery" id="textGallery">
+            </section>
+    </main>
+
+    <script type="module" src="js/data.js"></script>
+    <script type="module" src="js/utils.js"></script>
+    <script type="module" src="js/theme.js"></script>
+    <script type="module" src="js/pages/gallery.js"></script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>متن دوزبانه</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Vazirmatn:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="app-header">
+        <a href="index.html" class="back-button">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            بازگشت
+        </a>
+        <h1 class="app-title" id="textTitle"></h1>
+        <div class="theme-switch-wrapper">
+            <label class="theme-switch" for="checkbox">
+                <input type="checkbox" id="checkbox" />
+                <div class="slider round"></div>
+            </label>
+            <span class="theme-text">حالت شب</span>
+        </div>
+    </header>
+
+    <main class="container detail-page">
+        <div class="progress-container">
+            <div class="progress-bar" id="progressBar"></div>
+        </div>
+
+        <!-- دکمه کلی نمایش/مخفی کردن ترجمه‌ها -->
+        <div class="global-toggle-container">
+            <button class="toggle-translation-btn" id="globalToggleTranslationBtn">نمایش همه ترجمه‌ها</button>
+        </div>
+
+        <section class="text-content" id="textContent">
+            <!-- پاراگراف‌های متن اینجا توسط جاوااسکریپت بارگذاری می‌شوند -->
+        </section>
+    </main>
+
+    <script type="module" src="js/data.js"></script>
+    <script type="module" src="js/utils.js"></script>
+    <script type="module" src="js/theme.js"></script>
+    <script type="module" src="js/pages/detail.js"></script>
+</body>
+</html>
