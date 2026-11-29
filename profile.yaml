@@ -1,0 +1,55 @@
+# Applicant profile for DAAD program triage.
+# Fill all UNKNOWN / TODO fields before final eligibility scoring.
+applicant:
+  full_name: "TODO"
+  email: "TODO"
+  phone: "TODO"
+  nationality: "TODO"
+  country_of_residence: "TODO"
+  date_of_birth: "TODO"  # YYYY-MM-DD
+
+academic:
+  current_status: "TODO"  # undergraduate | graduate | doctoral | postdoc
+  current_university: "TODO"
+  country_of_university: "TODO"
+  degree_level: "TODO"
+  field_of_study: "TODO"
+  current_semester_or_year: "TODO"
+  gpa_or_grade: "TODO"
+  expected_graduation_date: "TODO"  # YYYY-MM-DD
+
+language:
+  german_level_cefr: "UNKNOWN"
+  german_test_type: "UNKNOWN"
+  german_test_score: "UNKNOWN"
+  german_test_date: "UNKNOWN"
+  english_level_cefr: "UNKNOWN"
+  english_test_type: "UNKNOWN"
+  english_test_score: "UNKNOWN"
+
+mobility:
+  prior_stays_in_germany: "UNKNOWN"
+  currently_in_germany: "UNKNOWN"
+  preferred_start_term: "Summer 2027"
+  preferred_program_types:
+    - "scholarship"
+    - "short course"
+    - "master"
+    - "research grant"
+
+constraints:
+  max_program_duration_months: "UNKNOWN"
+  budget_limit_eur: "UNKNOWN"
+  target_cities: []
+  excluded_cities: []
+
+documents:
+  cv_ready: "UNKNOWN"
+  motivation_letter_ready: "UNKNOWN"
+  transcripts_ready: "UNKNOWN"
+  recommendation_letters_ready: "UNKNOWN"
+  passport_valid_until: "UNKNOWN"
+
+notes:
+  - "Do not assume missing values."
+  - "Mark dependent checks as 'Unclear – profile data missing'."
